@@ -1,0 +1,2 @@
+# Sk-dishVersionChecker
+SkædishVersionChecker
